@@ -89,6 +89,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/annual-audit-compliance"
+                  className="text-gray-700 hover:text-black"
+                >
+                  Annual Audit Compliance
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/grievance-redressal-mechanism"
                   className="text-gray-700 hover:text-black"
                 >
